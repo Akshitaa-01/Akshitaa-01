@@ -10,7 +10,7 @@ const akshita = {
     role: "CS Student",
     languages: ["C++", "JavaScript", "TypeScript"],
     currentlyFocusedOn: ["Backend Engineering", "Data Structures & Algorithms"],
-    building: ["Full-Stack & Backend Projects"],
+    currentlyWorkingOn: ["Mini Redis (C++)"],
     favoriteThings: ["True Crime Podcasts", "Coffee", "Random Side Projects"],
     status: "Probably debugging something",
 };
@@ -19,15 +19,23 @@ const akshita = {
 
 **Languages** → C++ · JavaScript · TypeScript
 
+**Backend** → Node.js · Express.js · BullMQ · Mongoose 
+
+**Database** → MongoDB · Redis
+
 **Frontend** → HTML · CSS · EJS · Bootstrap  
 
-**Backend** → Node.js · Express.js · BullMQ
+**Tools** → Git · GitHub · Cloudinary · Render · Postman
 
-**Database** → MongoDB · Mongoose · Redis
+**Systems** → Linux · TCP Socket Programming
 
-**Tools** → Git · GitHub · Cloudinary · Render
 
----
+##  Currently Building
+
+### ⚙️ [Mini Redis](https://github.com/Akshitaa-01/mini-redis)
+
+Building a Redis-inspired in-memory key-value store from scratch in C++ to explore TCP networking, socket programming, and systems-level concepts.
+
 ## ✨ Projects
 
 ### 🏡 [StayHub](https://github.com/Akshitaa-01/Stayhub) · [Live Demo](https://stayhub-wq1q.onrender.com/listings)
